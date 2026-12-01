@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808"><title>Adapt Tech — Ordem de Serviço e Garantia</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#080808;color:#f4f4f4;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{width:min(100% - 28px,650px);margin:auto;padding:22px 0 45px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333;padding:10px 0 18px;letter-spacing:.14em;font-size:12px}.badge{border:1px solid #555;border-radius:30px;padding:4px 9px;color:#bbb;font-size:10px}.hero{text-align:center;padding:34px 8px 22px}.symbol{font-size:38px}.eyebrow,.step{font-size:11px;letter-spacing:.18em;color:#aaa}h1{font-size:clamp(34px,9vw,48px);line-height:1.04;letter-spacing:-.04em;margin:10px 0}p{color:#aaa}.card{background:#151515;border:1px solid #333;border-radius:18px;padding:20px;margin:14px 0}label{display:block;color:#ccc;font-size:12px;margin:14px 0}input,select,textarea{display:block;width:100%;margin-top:7px;background:#080808;color:#fff;border:1px solid #555;border-radius:10px;padding:13px;font:inherit;font-size:15px;min-height:47px}textarea{min-height:82px;resize:vertical}button{border:0;border-radius:11px;padding:14px;min-height:48px;font-weight:800;letter-spacing:.05em;cursor:pointer}.primary{background:#f3f3f3;color:#111;width:100%}.secondary{background:transparent;color:#eee;border:1px solid #666;width:100%;margin-top:9px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.note{font-size:11px}.error{font-size:12px;color:#ffb3b3;min-height:16px}.receipt{background:#f7f7f7;color:#111;border-radius:12px;padding:22px}.receipt h2{margin:0;font-size:22px}.receipt .sub{font-size:11px;color:#555}.oshead{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid #222;padding-bottom:14px}.osnum{text-align:right;font-size:12px}.status{display:inline-block;border:1px solid #555;padding:5px 9px;border-radius:20px;font-size:11px;font-weight:800;margin:14px 0}.sect{font-size:10px;letter-spacing:.13em;font-weight:800;color:#555;margin:18px 0 5px}.row{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dashed #bbb;font-size:12px}.row span{color:#555}.row strong{text-align:right;overflow-wrap:anywhere;max-width:62%}.terms{font-size:10px;color:#555;margin-top:18px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.actions .primary{grid-column:1/-1}footer{text-align:center;color:#777;font-size:10px;margin-top:20px}@media print{body{background:#fff;color:#111}header,.hero,.formarea,.no-print,footer{display:none!important}main{width:100%;padding:0}.receipt{border:1px solid #aaa;border-radius:0}.screen{display:block!important}body.print-warranty #paper{display:none!important}body.print-warranty #warrantyPaper{display:block!important}}
+</style></head>
+<body><main>
+<header><strong>ADAPT TECH</strong><span class="badge">ATENDIMENTO TÉCNICO</span></header>
+<section class="hero"><div class="symbol">▣</div><div class="eyebrow">ASSISTÊNCIA / ATENDIMENTO</div><h1>Ordem de<br>Serviço.</h1><p>Registre o recebimento, a avaliação e o serviço realizado.</p></section>
+<section class="formarea">
+<div class="card">
+<div class="eyebrow">01 / IDENTIFICAÇÃO DA LOJA</div>
+<label>Nome da loja<input id="shop" value="Adapt Tech" maxlength="70"></label>
+<div class="grid"><label>Telefone<input id="phone" placeholder="(00) 00000-0000"></label><label>CNPJ (opcional)<input id="cnpj" placeholder="00.000.000/0000-00"></label></div>
+</div>
+<div class="card">
+<div class="eyebrow">02 / DADOS DO CLIENTE</div>
+<label>Nome completo<input id="owner" maxlength="80" placeholder="Nome do cliente"></label>
+<div class="grid"><label>CPF (opcional)<input id="cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00"></label><label>Telefone<input id="clientPhone" placeholder="(00) 00000-0000"></label></div>
+</div>
+<div class="card">
+<div class="eyebrow">03 / APARELHO</div>
+<label>Modelo<select id="model"><option value="">Selecione o modelo</option><option>iPhone 17 Pro Max</option><option>iPhone 17 Pro</option><option>iPhone 17</option><option>iPhone 16 Pro Max</option><option>iPhone 16 Pro</option><option>iPhone 16</option><option>iPhone 15 Pro Max</option><option>iPhone 15 Pro</option><option>iPhone 15</option><option>iPhone 14 Pro Max</option><option>iPhone 14 Pro</option><option>iPhone 14</option><option>iPhone 13 Pro Max</option><option>iPhone 13 Pro</option><option>iPhone 13</option><option>iPhone 12</option><option>Outro modelo</option></select></label>
+<div class="grid"><label>IMEI / Nº de série (opcional)<input id="serial" maxlength="32" placeholder="Identificação do aparelho"></label><label>Cor / armazenamento<input id="variant" placeholder="Ex.: Preto / 128 GB"></label></div>
+<label>Condição na entrada<textarea id="condition" placeholder="Descreva riscos, trincas, estado físico e acessórios entregues."></textarea></label>
+</div>
+<div class="card">
+<div class="eyebrow">04 / SERVIÇO</div>
+<label>Serviço solicitado<textarea id="service" placeholder="Descreva o serviço solicitado pelo cliente."></textarea></label>
+<label>Status da ordem<select id="status"><option>Recebido para avaliação</option><option>Em análise</option><option>Aguardando aprovação do cliente</option><option>Em execução</option><option>Concluído</option><option>Não realizado</option></select></label>
+<div class="grid"><label>Valor (R$)<input id="price" inputmode="decimal" placeholder="0,00"></label><label>Previsão / entrega<input id="delivery" type="date"></label></div>
+<label>Observações<textarea id="notes" placeholder="Peças, garantia, condições acordadas e observações adicionais."></textarea></label>
+<div class="eyebrow" style="margin-top:22px">05 / CERTIFICADO DE GARANTIA</div>
+<div class="grid">
+<label>Prazo de garantia (dias)<input id="warrantyDays" type="number" min="1" max="3650" value="90"></label>
+<label>Início da garantia<input id="warrantyStart" type="date"></label>
+</div>
+<label>O que a garantia cobre<textarea id="coverage" placeholder="Descreva as peças ou serviços cobertos pela garantia."></textarea></label>
+<label>Condições / exclusões<textarea id="exclusions" placeholder="Ex.: não cobre danos por queda, líquido, mau uso ou violação. Ajuste conforme a garantia efetivamente oferecida."></textarea></label>
+<p class="note">Preencha com informações verdadeiras do atendimento. O status “Concluído” deve ser usado somente depois que o serviço tiver sido realmente executado.</p>
+<div class="error" id="err"></div>
+<button class="primary" id="generate">GERAR ORDEM DE SERVIÇO</button>
+<button class="secondary" id="generateWarranty">GERAR CERTIFICADO DE GARANTIA</button>
+</div></section>
+<section class="screen" id="result" style="display:none">
+<div class="receipt" id="paper">
+<div class="oshead"><div><h2 id="rShop">iUnlock</h2><div class="sub">ORDEM DE SERVIÇO</div><div class="sub" id="rContact"></div></div><div class="osnum"><b id="rNumber"></b><br><span id="rDate"></span></div></div>
+<div class="status" id="rStatus">RECEBIDO PARA AVALIAÇÃO</div>
+<div class="sect">DADOS DO CLIENTE</div>
+<div class="row"><span>Cliente</span><strong id="rOwner"></strong></div><div class="row"><span>CPF</span><strong id="rCpf"></strong></div><div class="row"><span>Telefone</span><strong id="rClientPhone"></strong></div>
+<div class="sect">IDENTIFICAÇÃO DO APARELHO</div>
+<div class="row"><span>Modelo</span><strong id="rModel"></strong></div><div class="row"><span>IMEI / Nº de série</span><strong id="rSerial"></strong></div><div class="row"><span>Cor / armazenamento</span><strong id="rVariant"></strong></div><div class="row"><span>Condição na entrada</span><strong id="rCondition"></strong></div>
+<div class="sect">SERVIÇO E CONDIÇÕES</div>
+<div class="row"><span>Serviço solicitado</span><strong id="rService"></strong></div><div class="row"><span>Valor</span><strong id="rPrice"></strong></div><div class="row"><span>Previsão / entrega</span><strong id="rDelivery"></strong></div><div class="row"><span>Observações</span><strong id="rNotes"></strong></div>
+<div class="terms">Este documento registra as informações desta ordem de serviço. A emissão, por si só, não comprova pagamento, execução ou conclusão do serviço. A situação registrada deve corresponder ao atendimento efetivamente realizado. Guarde uma via com a loja e outra com o cliente.</div>
+<div style="display:flex;justify-content:space-between;gap:24px;margin-top:42px;font-size:10px;color:#555"><div style="border-top:1px solid #777;padding-top:7px;width:48%">Assinatura do cliente</div><div style="border-top:1px solid #777;padding-top:7px;width:48%">Responsável pela loja</div></div>
+</div>
+<div class="actions no-print"><button class="primary" id="print">IMPRIMIR ORDEM DE SERVIÇO / PDF</button><button class="primary" id="warrantyPrint">IMPRIMIR GARANTIA / PDF</button><button class="secondary" id="edit">EDITAR ORDEM</button><button class="secondary" id="new">NOVA ORDEM</button></div>
+</section>
+<footer>Adapt Tech · Documento de atendimento da loja</footer>
+</main>
+<script>
+(()=>{const $=id=>document.getElementById(id);$('warrantyStart').value=new Date().toISOString().slice(0,10);const ids=['shop','phone','cnpj','owner','cpf','clientPhone','model','serial','variant','condition','service','status','price','delivery','notes','warrantyDays','warrantyStart','coverage','exclusions'];const val=id=>$(id).value.trim();function fmtDate(v){return v?new Date(v+'T12:00:00').toLocaleDateString('pt-BR'):'Não informada'}$('cpf').oninput=e=>{let v=e.target.value.replace(/\D/g,'').slice(0,11);v=v.replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d{1,2})$/,'$1-$2');e.target.value=v};$('generate').onclick=()=>{if(!val('owner')||!val('model')||!val('service')){$('err').textContent='Informe o nome do cliente, o modelo e o serviço solicitado.';return}$('err').textContent='';const n='OS-'+new Date().toISOString().slice(2,10).replaceAll('-','')+'-'+Math.floor(1000+Math.random()*9000);$('rNumber').textContent=n;$('rDate').textContent='Emissão: '+new Date().toLocaleString('pt-BR');$('rShop').textContent=val('shop')||'Adapt Tech';$('rContact').textContent=[val('phone'),val('cnpj')?'CNPJ: '+val('cnpj'): ''].filter(Boolean).join(' · ');const map={rStatus:val('status').toUpperCase(),rOwner:val('owner'),rCpf:val('cpf')||'Não informado',rClientPhone:val('clientPhone')||'Não informado',rModel:val('model'),rSerial:val('serial')||'Não informado',rVariant:val('variant')||'Não informado',rCondition:val('condition')||'Não informado',rService:val('service'),rPrice:val('price')?'R$ '+val('price'):'A combinar',rDelivery:fmtDate(val('delivery')),rNotes:val('notes')||'Nenhuma'};Object.entries(map).forEach(([k,v])=>$(k).textContent=v);document.querySelector('.formarea').style.display='none';$('result').style.display='block';window.scrollTo(0,0)};$('print').onclick=()=>window.print();$('edit').onclick=()=>{$('result').style.display='none';document.querySelector('.formarea').style.display='block';window.scrollTo(0,0)};$('new').onclick=()=>{ids.forEach(id=>{if(id==='shop')return;if(id==='status')$(id).selectedIndex=0;else $(id).value=''});$('result').style.display='none';document.querySelector('.formarea').style.display='block';window.scrollTo(0,0)};
+$('generateWarranty').onclick=()=>{
+if(!val('owner')||!val('model')||!val('service')||!val('warrantyDays')||Number(val('warrantyDays'))<1){$('err').textContent='Informe cliente, modelo, serviço e prazo válido de garantia.';return}
+$('err').textContent='';
+const start=val('warrantyStart')?new Date(val('warrantyStart')+'T12:00:00'):new Date();
+const end=new Date(start);end.setDate(end.getDate()+Number(val('warrantyDays')));
+const date=d=>d.toLocaleDateString('pt-BR');
+$('wNumber').textContent='GAR-'+new Date().toISOString().slice(2,10).replaceAll('-','')+'-'+Math.floor(1000+Math.random()*9000);
+$('wIssued').textContent='Emitido: '+date(new Date());
+const wm={wContact:[val('phone'),val('cnpj')?'CNPJ: '+val('cnpj'): ''].filter(Boolean).join(' · '),wOwner:val('owner'),wCpf:val('cpf')||'Não informado',wClientPhone:val('clientPhone')||'Não informado',wModel:val('model'),wSerial:val('serial')||'Não informado',wVariant:val('variant')||'Não informado',wService:val('service'),wDays:Number(val('warrantyDays'))+' dias',wStart:date(start),wEnd:date(end),wPrice:val('price')?'R$ '+val('price'):'Não informado',wCoverage:val('coverage')||'Conforme serviço descrito e condições acordadas com o cliente.',wExclusions:val('exclusions')||'Aplicam-se as condições legais e as condições informadas no atendimento.'};
+Object.entries(wm).forEach(([k,v])=>$(k).textContent=v);
+document.querySelector('.formarea').style.display='none';$('result').style.display='block';$('paper').style.display='none';$('warrantyPaper').style.display='block';document.body.classList.add('print-warranty');window.scrollTo(0,0);
+};
+$('print').onclick=()=>{document.body.classList.remove('print-warranty');$('paper').style.display='block';$('warrantyPaper').style.display='none';window.print()};
+$('warrantyPrint').onclick=()=>window.print();
+})();
+</script></body></html>
